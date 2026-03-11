@@ -16,6 +16,7 @@
     "react-redux": "^9.2.0",
     "redux": "^5.0.1",
     "redux-actions": "^3.0.3",
+    "redux-saga": "^1.4.2",
     "vite": "^5.4.20"
   }
 }
