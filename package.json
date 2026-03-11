@@ -1,5 +1,10 @@
 {
   "dependencies": {
-    "vite": "^5.4.20"
+    "@mui/icons-material": "^7.3.9",
+    "@mui/material": "^7.3.9",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "redux": "^5.0.1",
+    "vite": "^7.3.1"
   }
 }
